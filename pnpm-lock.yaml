@@ -37,7 +37,7 @@ importers:
         version: 11.2.5(@grpc/grpc-js@1.13.6)(@nestjs/common@11.0.16(class-transformer@0.5.1)(class-validator@0.14.0)(file-type@20.4.1(supports-color@8.1.1))(reflect-metadata@0.1.13)(rxjs@7.8.1))(@nestjs/core@11.1.18)(reflect-metadata@0.1.13)(rxjs@7.8.1)
       '@nestjs/mongoose':
         specifier: ^10.0.1
-        version: 10.0.1(@nestjs/common@11.0.16(class-transformer@0.5.1)(class-validator@0.14.0)(file-type@20.4.1(supports-color@8.1.1))(reflect-metadata@0.1.13)(rxjs@7.8.1))(@nestjs/core@11.1.18)(mongoose@8.24.7(socks@2.7.1)(supports-color@8.1.1))(reflect-metadata@0.1.13)(rxjs@7.8.1)
+        version: 10.0.1(@nestjs/common@11.0.16(class-transformer@0.5.1)(class-validator@0.14.0)(file-type@20.4.1(supports-color@8.1.1))(reflect-metadata@0.1.13)(rxjs@7.8.1))(@nestjs/core@11.1.18)(mongoose@8.24.10(socks@2.7.1)(supports-color@8.1.1))(reflect-metadata@0.1.13)(rxjs@7.8.1)
       '@nestjs/platform-express':
         specifier: ^10.0.0
         version: 10.0.0(@nestjs/common@11.0.16(class-transformer@0.5.1)(class-validator@0.14.0)(file-type@20.4.1(supports-color@8.1.1))(reflect-metadata@0.1.13)(rxjs@7.8.1))(@nestjs/core@11.1.18)(supports-color@8.1.1)
@@ -54,8 +54,8 @@ importers:
         specifier: link:@types/@faker-js/faker
         version: link:@types/@faker-js/faker
       mongoose:
-        specifier: ^8.24.7
-        version: 8.24.7(socks@2.7.1)(supports-color@8.1.1)
+        specifier: ^8.24.10
+        version: 8.24.10(socks@2.7.1)(supports-color@8.1.1)
       nestjs-grpc-exceptions:
         specifier: ^0.2.1
         version: 0.2.1(@grpc/grpc-js@1.13.6)(@nestjs/common@11.0.16(class-transformer@0.5.1)(class-validator@0.14.0)(file-type@20.4.1(supports-color@8.1.1))(reflect-metadata@0.1.13)(rxjs@7.8.1))(@nestjs/core@11.1.18)(@nestjs/microservices@11.2.5)
@@ -3130,8 +3130,8 @@ packages:
       socks:
         optional: true
 
-  mongoose@8.24.7:
-    resolution: {integrity: sha512-+hrEOLpLGPgOt7S/UrcBAKZ4gvB6+5qf16jspWH5xQ8WtQu9lRTzcqy04ZNQrlIox4Pl6Nh2RzlNDPSOFw9rng==}
+  mongoose@8.24.10:
+    resolution: {integrity: sha512-mvIBeudAZjSXteYMl66KA/2SJoTPAYqkkFLiZK5mzrquNDbDwmtvnK9azSRXKz0TWcCcc5ATG6WiOU0qsp2xNw==}
     engines: {node: '>=16.20.1'}
 
   mpath@0.9.0:
@@ -4266,7 +4266,7 @@ snapshots:
   '@angular-devkit/core@16.1.0(chokidar@3.5.3)':
     dependencies:
       ajv: 8.12.0
-      ajv-formats: 2.1.1(ajv@8.12.0)
+      ajv-formats: 2.1.1
       jsonc-parser: 3.2.0
       rxjs: 7.8.1
       source-map: 0.7.4
@@ -5024,11 +5024,11 @@ snapshots:
     optionalDependencies:
       '@grpc/grpc-js': 1.13.6
 
-  '@nestjs/mongoose@10.0.1(@nestjs/common@11.0.16(class-transformer@0.5.1)(class-validator@0.14.0)(file-type@20.4.1(supports-color@8.1.1))(reflect-metadata@0.1.13)(rxjs@7.8.1))(@nestjs/core@11.1.18)(mongoose@8.24.7(socks@2.7.1)(supports-color@8.1.1))(reflect-metadata@0.1.13)(rxjs@7.8.1)':
+  '@nestjs/mongoose@10.0.1(@nestjs/common@11.0.16(class-transformer@0.5.1)(class-validator@0.14.0)(file-type@20.4.1(supports-color@8.1.1))(reflect-metadata@0.1.13)(rxjs@7.8.1))(@nestjs/core@11.1.18)(mongoose@8.24.10(socks@2.7.1)(supports-color@8.1.1))(reflect-metadata@0.1.13)(rxjs@7.8.1)':
     dependencies:
       '@nestjs/common': 11.0.16(class-transformer@0.5.1)(class-validator@0.14.0)(file-type@20.4.1(supports-color@8.1.1))(reflect-metadata@0.1.13)(rxjs@7.8.1)
       '@nestjs/core': 11.1.18(@nestjs/common@11.0.16(class-transformer@0.5.1)(class-validator@0.14.0)(file-type@20.4.1(supports-color@8.1.1))(reflect-metadata@0.1.13)(rxjs@7.8.1))(@nestjs/microservices@11.2.5)(@nestjs/platform-express@10.0.0)(reflect-metadata@0.1.13)(rxjs@7.8.1)
-      mongoose: 8.24.7(socks@2.7.1)(supports-color@8.1.1)
+      mongoose: 8.24.10(socks@2.7.1)(supports-color@8.1.1)
       reflect-metadata: 0.1.13
       rxjs: 7.8.1
 
@@ -5668,8 +5668,8 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  ajv-formats@2.1.1(ajv@8.12.0):
-    optionalDependencies:
+  ajv-formats@2.1.1:
+    dependencies:
       ajv: 8.12.0
 
   ajv-formats@3.0.1(ajv@8.17.1):
@@ -7574,7 +7574,7 @@ snapshots:
     optionalDependencies:
       socks: 2.7.1
 
-  mongoose@8.24.7(socks@2.7.1)(supports-color@8.1.1):
+  mongoose@8.24.10(socks@2.7.1)(supports-color@8.1.1):
     dependencies:
       bson: 6.10.4
       kareem: 2.6.3
